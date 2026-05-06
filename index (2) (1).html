@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label for="user_name">Ім'я:</label>
+        <input type="text" id="user_name" placeholder="Your name">
+
+        <br>
+        <br>
+
+        <label for="user_email">Логін:</label>
+        <input type="email" id="user_email" placeholder="Your Email">
+
+        <br>
+        <br>
+
+        <label for="user_password">Пароль:</label>
+        <input type="password" id="user_password" placeholder="Your password">
+
+        <br>
+        <br>
+
+        <label for="user_phone">Номер телевону:</label>
+        <input type="tel" id="user_phone" placeholder="0xx-xxx-xx-xx">
+
+        <br>
+        <br>
+
+        <label for="age">Вік</label>
+        <input type="number" id="age" name="age" value="1" min="0">
+        
+        <br>
+        <br>
+
+        <label for="user_gender">Стать:</label>
+        <br>
+        <br>
+        <input type="radio" name="user_gender">Чоловік
+        <br>
+        <br>
+        <input type="radio" name="user_gender">Жінка
+
+        <br>
+
+        <select name="user_country" id="user_country">
+            <option value="none">None</option>
+            <option value="Ukraine">Україна</option>
+            <option value="Poland">Польща</option>
+            <option value="usa">США</option>
+        </select>
+
+        <br>
+        <br>
+
+        <label for="language">Мова:</label>
+        <br>
+        <br>
+        <input type="checkbox" name="language">Англійська
+        <br>
+        <br>
+        <input type="checkbox" name="language">Іспанська
+        <br>
+        <br>
+        <input type="checkbox" name="language">Українська
+
+        <br>
+        <br>
+
+        <label for="city">Місто:</label>
+        <input list="cities" id="city" name="city">
+        <datalist id="cities">
+            <option value="Київ">
+            <option value="Харків">
+            <option value="Львів">
+        </datalist>
+
+        <br>
+        <br>
+
+        <input type="reset" value="Очистити">
+        <br>
+        <br>
+        <input type="submit" value="Відправити">
+
+    </form>
+</body>
+</html>
